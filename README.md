@@ -8,10 +8,10 @@
     Sou um desenvolvedor focado em interfaces funcionais. Transformo necessidades de negócios locais em soluções web reais, utilizando <b>JavaScript, TypeScript e Node.js</b>.
   </p>
   
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-pires-queiroz-6a7a84386/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:SEU-EMAIL@GMAIL.COM">
+  <a href="mailto:joaopedropiresqueiroz10@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
